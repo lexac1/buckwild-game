@@ -1,0 +1,181 @@
+# Credits
+
+| File | Work | Author | License | Source |
+|---|---|---|---|---|
+| models/char/hunter.glb | Wood_Male_01 from the Rocketbox avatars (repainted, with a vest added) | Microsoft | MIT, full text at the end | https://github.com/microsoft/Microsoft-Rocketbox |
+| models/char/anims.glb | Universal Animation Library | Quaternius | CC0 | https://quaternius.com |
+| models/folk/*.glb | Microsoft Rocketbox avatars, given the game's skeleton | Microsoft | MIT | https://github.com/microsoft/Microsoft-Rocketbox |
+| models/animal/whitetail.glb | Walk Deer | Eseyeyo | CC Attribution | https://sketchfab.com/3d-models/7d988ce63dae499297bc2c46007240f0 |
+| models/animal/megastag.glb | Old Deer Male (reshaped, bigger antlers) | CDmir (Čestmír Dammer) | CC0 | https://opengameart.org/content/old-deer-male |
+| models/animal/moose.glb | Elk | Stacy Jnsn | CC Attribution | https://sketchfab.com/3d-models/6bd89c96005d42ba91e5696a5cece020 |
+| models/animal/wolf.glb | Fully Rigged IK/FK Wolf | stephenmmichie | CC Attribution | https://sketchfab.com/3d-models/e96cb4ad45ef4766a02a305ce8d652b8 |
+| models/animal/bear.glb | Bear | Nyilonelycompany | CC Attribution | https://sketchfab.com/3d-models/ce0d5eb86cf5459bb6bd20244cb44b27 |
+| models/animal/wolf_howl.glb | Alpha wolf | PrinceAli | CC Attribution | https://sketchfab.com/3d-models/eabfb1220f3d4c4c88f3216bcf3d3bd0 |
+| models/wild/*.glb | Repainted, re-rigged and LODded by tools/bake-animals.ts from Walk Deer, Old Deer Male, Elk, Fully Rigged IK/FK Wolf and Bear (reposed and reshaped by tools/bear-shape.ts) | Eseyeyo, CDmir, Stacy Jnsn, stephenmmichie, Nyilonelycompany | CC Attribution, except Old Deer Male (CC0) | see the models/animal rows above |
+| models/wild/cougar.glb | Lion animation low poly, reshaped, repainted and re-rigged by tools/bake-animals.ts | shabahaykel | CC Attribution | https://sketchfab.com/3d-models/47a9037f236740cabbed1388bf89463d |
+| models/wild/boar.glb | Pig, reshaped, repainted and re-rigged by tools/bake-animals.ts | 16nharris | CC Attribution | https://sketchfab.com/3d-models/83358848ab0b4b7c8cbbe9d6b0860468 |
+| models/wild/elk.glb | Deer, repainted and re-rigged by tools/bake-animals.ts | Graham.Tyler | CC Attribution | https://sketchfab.com/3d-models/f9ebf2fd3a1646c5a571038d141e77c3 |
+| models/wild/coyote.glb | Low Poly wolf, reshaped, repainted and re-rigged by tools/bake-animals.ts | manoeldarochadeoliveira | CC Attribution | https://sketchfab.com/3d-models/c6baa6970e724c6a97d5e1ecb8823179 |
+| models/wild/fox.glb | Fox, repainted and re-rigged by tools/bake-animals.ts | victory_ | CC Attribution | https://sketchfab.com/3d-models/7a31d0ca279d48e9b65091f191b00de1 |
+| models/wild/raccoon.glb | Raccoon, repainted and re-rigged by tools/bake-animals.ts | tommar49 | CC Attribution | https://sketchfab.com/3d-models/d9ecbe0e31a94e5c80aa3b567ec797ec |
+| models/wild/beaver.glb | Castor - Castor Canadensis, repainted and re-rigged by tools/bake-animals.ts | iqvi | CC Attribution | https://sketchfab.com/3d-models/6d33b98e995e4e308e0f06ec602f63d9 |
+| models/wild/rabbit.glb | Rabbit Rigged, reshaped, repainted and re-rigged by tools/bake-animals.ts | FourthGreen | CC Attribution | https://sketchfab.com/3d-models/e7213589744d436b9d96e2dbb31198a5 |
+| models/wild/bison.glb | American Bison, repainted and rigged by tools/bake-animals.ts | sciamop | CC Attribution | https://sketchfab.com/3d-models/d9e2d7f3ed0e4f9e98e154d0f05cfd9d |
+| models/wild/blackbear.glb | Bear, reshaped and repainted by tools/bake-animals.ts | Nyilonelycompany | CC Attribution | https://sketchfab.com/3d-models/ce0d5eb86cf5459bb6bd20244cb44b27 |
+| models/wild/bighorn.glb | Bighorn Sheep, repainted, given full curl horns and re-rigged by tools/bake-animals.ts | Nioma van der Steen | CC Attribution | https://sketchfab.com/3d-models/d02aca356cfb4d5b9836b7c4663bd447 |
+| models/wild/caribou.glb | Deer, reshaped with new antlers and repainted by tools/bake-animals.ts | Graham.Tyler | CC Attribution | https://sketchfab.com/3d-models/f9ebf2fd3a1646c5a571038d141e77c3 |
+| models/wild/polarbear.glb | Bear, reshaped and repainted by tools/bake-animals.ts | Nyilonelycompany | CC Attribution | https://sketchfab.com/3d-models/ce0d5eb86cf5459bb6bd20244cb44b27 |
+| models/weapon/rifle.glb | Hunting Rifle | Charlie Tinley | CC Attribution | https://sketchfab.com/3d-models/5df7cc598b134b1cb19d41669df05c4b |
+| models/weapon/shotgun.glb | Remigton 870 | alx-tr-jr-LDN | CC Attribution | https://sketchfab.com/3d-models/3670589e70d144ef9d5563adfe119a60 |
+| models/weapon/shotgun_semi.glb | Italian Hunting Shotgun | Icaro Arrigoni | CC Attribution | https://sketchfab.com/3d-models/3a0845fd82b94f728b5e330e8bf16d86 |
+| models/weapon/ar.glb | Ar15 | wburton | CC Attribution | https://sketchfab.com/3d-models/924e1cc70ce34c8887c3031f7658889b |
+| models/weapon/lr300.glb | LR-300 ML-A Assault Rifle | Icaro Arrigoni | CC Attribution | https://sketchfab.com/3d-models/ac375d2498bd4a59a23a878312b6ac43 |
+| models/weapon/revolver.glb | High Caliber Revolver | Comrade1280 | CC Attribution | https://sketchfab.com/3d-models/038416d7fb2649e2833d5989b47885db |
+| models/weapon/deagle.glb | Desert Eagle (lettering painted out) | Minte Elseviers | CC Attribution | https://sketchfab.com/3d-models/334462df58b942759122567fa0b81113 |
+| models/weapon/minigun.glb | M134 handheld (Minigun) | Alexander_Borisevich | CC Attribution | https://sketchfab.com/3d-models/8f008c3e18934707a834cde8c72364f5 |
+| models/weapon/rpg.glb | RPG 7 ( Free Model ) | javadbayat | CC Attribution | https://sketchfab.com/3d-models/99c0af8a1803490a86edc48cd3bfc700 |
+| models/weapon/grenadelauncher.glb | Game Ready PBR Grenade Launcher GL-06 | Leo_Newman | CC Attribution | https://sketchfab.com/3d-models/c06031637904402c85179bfce8b73e28 |
+| models/weapon/bow.glb | Compound Bow | Jadon_TheArtist | CC Attribution | https://sketchfab.com/3d-models/962312982e984e97882fb61cdc5c8cc7 |
+| models/weapon/flamethrower.glb | Flamethrower | soidev | CC Attribution | https://sketchfab.com/3d-models/124903a55ac54defbf44be2734ce6099 |
+| models/weapon/chainsaw.glb | Chainsaw | Rescue3D Assets | CC Attribution | https://sketchfab.com/3d-models/8d1c55a879b046ba940414f5ee57f401 |
+| models/weapon/molotov.glb | Molotov Cocktail | godlike | CC Attribution | https://sketchfab.com/3d-models/d78c0bfaf7e2448cbd98a485ab079ad2 |
+| models/weapon/dynamite.glb | Dynamite bundle | DJMaesen | CC Attribution | https://sketchfab.com/3d-models/6d333be39e454b458d48ad86f8a78df4 |
+| models/weapon/grenade.glb | Hand Grenade M67 | Sean Thomas | CC Attribution | https://sketchfab.com/3d-models/e10ddaba28ba44b2ac060706f7e85595 |
+| models/weapon/binoculars.glb | Zeiss6x30 Binoculars - GameAsset | David Falke | CC Attribution | https://sketchfab.com/3d-models/6592de15286149de97b171c1fc74e3c6 |
+| models/vehicle/atv.glb | Five Props Assignment (the quad only: straightened, resized, repainted, with new wheels) | MyrddinMonstrey | CC BY 4.0 | https://sketchfab.com/3d-models/five-props-assignment-3af057932ede453a999c1573a26095ae |
+| models/vehicle/pickup.glb | Toyota Pickup truck (name and plates painted out) | alban | CC Attribution | https://sketchfab.com/3d-models/cad83751a295463bbb8b823c11a181ea |
+| models/vehicle/jeep.glb | Jeep Rubicon | Armawiz | CC Attribution | https://sketchfab.com/3d-models/178f22467bae4c729bdcc15dbc7e445d |
+| models/prop/lodge.glb | Log Cabin | Danciu Cristian-Alexa | CC Attribution | https://sketchfab.com/3d-models/526b1eb74e054baf9e25f00a8cd1bc81 |
+| models/prop/cabin.glb | Cheap Log Cabin | bilgehan.korkmaz | CC Attribution | https://sketchfab.com/3d-models/2980981e686d45bebfd871d273457da1 |
+| models/prop/campfire.glb | Campfire | Mandrake | CC Attribution | https://sketchfab.com/3d-models/1f6834effb514d4c8a0fd34accb88251 |
+| models/prop/crate.glb | wooden_crate_01 | Poly Haven | CC0 | https://polyhaven.com/a/wooden_crate_01 |
+| models/prop/barrel.glb | barrel_03 | Poly Haven | CC0 | https://polyhaven.com/a/barrel_03 |
+| models/nature/fern.glb | fern_02 | Poly Haven | CC0 | https://polyhaven.com/a/fern_02 |
+| models/nature/shrub_a.glb | shrub_03 | Poly Haven | CC0 | https://polyhaven.com/a/shrub_03 |
+| models/nature/shrub_b.glb | shrub_04 | Poly Haven | CC0 | https://polyhaven.com/a/shrub_04 |
+| models/nature/rock_moss_a.glb | rock_moss_set_01 | Poly Haven | CC0 | https://polyhaven.com/a/rock_moss_set_01 |
+| models/nature/rock_moss_b.glb | rock_moss_set_02 | Poly Haven | CC0 | https://polyhaven.com/a/rock_moss_set_02 |
+| models/nature/stump.glb | tree_stump_01 | Poly Haven | CC0 | https://polyhaven.com/a/tree_stump_01 |
+| models/nature/log.glb | dead_tree_trunk | Poly Haven | CC0 | https://polyhaven.com/a/dead_tree_trunk |
+| models/nature/boulder.glb | boulder_01 | Poly Haven | CC0 | https://polyhaven.com/a/boulder_01 |
+| models/nature/rock_a.glb | rock_07 | Poly Haven | CC0 | https://polyhaven.com/a/rock_07 |
+| models/nature/rock_b.glb | rock_09 | Poly Haven | CC0 | https://polyhaven.com/a/rock_09 |
+| models/nature/cliff_a.glb | rock_face_01 | Poly Haven | CC0 | https://polyhaven.com/a/rock_face_01 |
+| models/nature/cliff_b.glb | rock_face_02 | Poly Haven | CC0 | https://polyhaven.com/a/rock_face_02 |
+| models/nature/branches.glb | dry_branches_medium_01 | Poly Haven | CC0 | https://polyhaven.com/a/dry_branches_medium_01 |
+| models/nature/fir_sapling.glb | fir_sapling | Poly Haven | CC0 | https://polyhaven.com/a/fir_sapling |
+| models/nature/desert_boulder_a.glb | namaqualand_boulder_02 | Poly Haven | CC0 | https://polyhaven.com/a/namaqualand_boulder_02 |
+| models/nature/desert_boulder_b.glb | namaqualand_boulder_03 | Poly Haven | CC0 | https://polyhaven.com/a/namaqualand_boulder_03 |
+| models/nature/desert_boulder_c.glb | namaqualand_boulder_04 | Poly Haven | CC0 | https://polyhaven.com/a/namaqualand_boulder_04 |
+| models/nature/desert_boulder_d.glb | namaqualand_boulder_06 | Poly Haven | CC0 | https://polyhaven.com/a/namaqualand_boulder_06 |
+| models/nature/desert_stones.glb | namaqualand_stones_01 | Poly Haven | CC0 | https://polyhaven.com/a/namaqualand_stones_01 |
+| models/nature/desert_rocks.glb | namaqualand_rocks_01 | Poly Haven | CC0 | https://polyhaven.com/a/namaqualand_rocks_01 |
+| models/nature/desert_succulent.glb | cheiridopsis_succulent | Poly Haven | CC0 | https://polyhaven.com/a/cheiridopsis_succulent |
+| models/nature/desert_branch.glb | dead_quiver_branch_01 | Poly Haven | CC0 | https://polyhaven.com/a/dead_quiver_branch_01 |
+| models/north/trawler.glb | Trawler | JasperTobias | CC Attribution | https://sketchfab.com/3d-models/421f3239115c44539686fcb62835f115 |
+| models/north/whale.glb | Skeleton - North Atlantic Right Whale | Ingenium Canada | CC Attribution | https://sketchfab.com/3d-models/5c8664c56f9a4cf3ae6d9b8ec33b8dba |
+| models/north/dogsled.glb | Dog Sled | sayumiQ | CC Attribution | https://sketchfab.com/3d-models/2408447c5787461ab7b7ae5a9beb4408 |
+| models/north/mailbox.glb | US Mailbox | Yaroslav Dubovikov | CC Attribution | https://sketchfab.com/3d-models/3376b03ebf1d45ea99fbb6ff350489da |
+| models/north/dish.glb | Satellite Comms | Duane's Mind | CC Attribution | https://sketchfab.com/3d-models/4be56951da39429a963ee12140bbff57 |
+| models/north/stove.glb | Old Wood Stove | Yousof Hajizeinali | CC Attribution | https://sketchfab.com/3d-models/c715e7333f8a456ea27c67adf36b81d1 |
+| models/north/chair.glb | Q-Week 5 prop scene Bangkok Thailand | NicoFoets | CC Attribution | https://sketchfab.com/3d-models/3b2cbe445d884fde8f3510d11763545c |
+| models/north/snowmobile.glb | Snowmobile - CT4012 | axemcb | CC Attribution | https://sketchfab.com/3d-models/8ba7bc7df72f4ee7a44560497e199953 |
+| models/north/boat.glb | Fishing Boat | gozdemrl | CC Attribution | https://sketchfab.com/3d-models/c28524cae8f247b4a98c05fece40f276 |
+| tex/bark_brown_02.* | bark_brown_02 | Poly Haven | CC0 | https://polyhaven.com/a/bark_brown_02 |
+| tex/brown_mud_leaves_01.* | brown_mud_leaves_01 | Poly Haven | CC0 | https://polyhaven.com/a/brown_mud_leaves_01 |
+| tex/cliff_side.* | cliff_side | Poly Haven | CC0 | https://polyhaven.com/a/cliff_side |
+| tex/forest_leaves_03.* | forest_leaves_03 | Poly Haven | CC0 | https://polyhaven.com/a/forest_leaves_03 |
+| tex/forrest_ground_01.* | forrest_ground_01 | Poly Haven | CC0 | https://polyhaven.com/a/forrest_ground_01 |
+| tex/gravel_road.* | gravel_road | Poly Haven | CC0 | https://polyhaven.com/a/gravel_road |
+| tex/leafy_grass.* | leafy_grass | Poly Haven | CC0 | https://polyhaven.com/a/leafy_grass |
+| tex/pine_bark.* | pine_bark | Poly Haven | CC0 | https://polyhaven.com/a/pine_bark |
+| tex/rock_face_03.* | rock_face_03 | Poly Haven | CC0 | https://polyhaven.com/a/rock_face_03 |
+| tex/rock_wall_08.* | rock_wall_08 | Poly Haven | CC0 | https://polyhaven.com/a/rock_wall_08 |
+| tex/rocky_trail_02.* | rocky_trail_02 | Poly Haven | CC0 | https://polyhaven.com/a/rocky_trail_02 |
+| tex/snow_02.* | snow_02 | Poly Haven | CC0 | https://polyhaven.com/a/snow_02 |
+| tex/sparse_grass.* | sparse_grass | Poly Haven | CC0 | https://polyhaven.com/a/sparse_grass |
+| tex/gravelly_sand.*.webp | gravelly_sand | Poly Haven | CC0 | https://polyhaven.com/a/gravelly_sand |
+| tex/aerial_beach_01.*.webp | aerial_beach_01 | Poly Haven | CC0 | https://polyhaven.com/a/aerial_beach_01 |
+| tex/dry_ground_rocks.*.webp | dry_ground_rocks | Poly Haven | CC0 | https://polyhaven.com/a/dry_ground_rocks |
+| tex/mud_cracked_dry_03.*.webp | mud_cracked_dry_03 | Poly Haven | CC0 | https://polyhaven.com/a/mud_cracked_dry_03 |
+| tex/asphalt_02.*.webp | asphalt_02 | Poly Haven | CC0 | https://polyhaven.com/a/asphalt_02 |
+| tex/sandstone_cracks.*.webp | sandstone_cracks | Poly Haven | CC0 | https://polyhaven.com/a/sandstone_cracks |
+| tex/rocky_terrain_03.* | rocky_terrain_03 | Poly Haven | CC0 | https://polyhaven.com/a/rocky_terrain_03 |
+| tex/snow_field_aerial.* | snow_field_aerial | Poly Haven | CC0 | https://polyhaven.com/a/snow_field_aerial |
+| tex/gray_rocks.* | gray_rocks | Poly Haven | CC0 | https://polyhaven.com/a/gray_rocks |
+| tex/lichen_rock.* | lichen_rock | Poly Haven | CC0 | https://polyhaven.com/a/lichen_rock |
+| tex/snow_03.* | snow_03 | Poly Haven | CC0 | https://polyhaven.com/a/snow_03 |
+| fonts/national-park.woff2 | National Park (typeface) | Andrea Herstowski, Ben Hoepner, Jeremy Shellhorn | SIL OFL 1.1 | https://fonts.google.com/specimen/National+Park |
+| fonts/public-sans.woff2 | Public Sans (typeface) | USWDS, Dan Williams, Pablo Impallari, Rodrigo Fuenzalida | SIL OFL 1.1 | https://public-sans.digital.gov |
+| ui/* | Shop pictures and silhouettes | Rendered from the credited models above | Same licenses as the models | See each model row |
+| audio/nature.m4a | American crow (field recording, cut and cleaned) | Skyler Principe | CC BY 4.0 | https://www.inaturalist.org/observations/195834674 |
+| audio/nature.m4a | Blue jay (field recording, cut and cleaned) | Mila Barreto | CC BY 4.0 | https://www.inaturalist.org/observations/187331863 |
+| audio/nature.m4a | Blue jay (field recording, cut and cleaned) | Nick Kleinschmidt | CC BY 4.0 | https://www.inaturalist.org/observations/70316945 |
+| audio/nature.m4a | Blue jay (field recording, cut and cleaned) | Chase Harris | CC0 | https://www.inaturalist.org/observations/349599336 |
+| audio/nature.m4a | Black-capped chickadee (field recording, cut and cleaned) | Richard Littauer | CC BY 4.0 | https://www.inaturalist.org/observations/55089671 |
+| audio/nature.m4a | Black-capped chickadee (field recording, cut and cleaned) | Kathlin Simpkins | CC0 | https://www.inaturalist.org/observations/121443360 |
+| audio/nature.m4a | White-breasted nuthatch (field recording, cut and cleaned) | Jonathan Layman | CC BY 4.0 | https://www.inaturalist.org/observations/71144408 |
+| audio/nature.m4a | Downy woodpecker drumming (field recording, cut and cleaned) | Thomas Koffel | CC BY 4.0 | https://www.inaturalist.org/observations/20793463 |
+| audio/nature.m4a | Downy woodpecker drumming (field recording, cut and cleaned) | Kristi Zoebelein | CC0 | https://www.inaturalist.org/observations/269955913 |
+| audio/nature.m4a | Pileated woodpecker (field recording, cut and cleaned) | Chase Harris | CC0 | https://www.inaturalist.org/observations/344814922 |
+| audio/nature.m4a | Barred owl (field recording, cut and cleaned) | Chase Harris | CC0 | https://www.inaturalist.org/observations/344110459 |
+| audio/nature.m4a | Barred owl (field recording, cut and cleaned) | murl10 | CC0 | https://www.inaturalist.org/observations/340694602 |
+| audio/nature.m4a | Great horned owl (field recording, cut and cleaned) | Ken Kneidel | CC0 | https://www.inaturalist.org/observations/67055570 |
+| audio/nature.m4a | Gray wolves, Oregon (field recording, cut and cleaned) | Konshau Duman | CC BY 4.0 | https://www.inaturalist.org/observations/400494698 |
+| audio/nature.m4a | Snowy tree cricket (field recording, cut and cleaned) | jeremyinglis | CC0 | https://www.inaturalist.org/observations/393335997 |
+| audio/nature.m4a | Stream (433589 stream-river-water-up-close, cut) | jackthemurray | CC0 | https://commons.wikimedia.org/wiki/File:433589_jackthemurray_stream-river-water-up-close.wav |
+| audio/nature.m4a | Canyon wren (field recording, cut and cleaned) | Daniel S. | CC BY 4.0 | https://www.inaturalist.org/observations/308547414 |
+| audio/nature.m4a | Canyon wren (field recording, cut and cleaned) | Tyler Ekholm | CC BY 4.0 | https://www.inaturalist.org/observations/162579053 |
+| audio/nature.m4a | Canyon wren (field recording, cut and cleaned) | bobnieman | CC BY 4.0 | https://www.inaturalist.org/observations/125537929 |
+| audio/nature.m4a | Cactus wren (field recording, cut and cleaned) | Clifton Ladd, C.W.B. | CC BY 4.0 | https://www.inaturalist.org/observations/366787128 |
+| audio/nature.m4a | Cactus wren (field recording, cut and cleaned) | Annie Evankow | CC BY 4.0 | https://www.inaturalist.org/observations/107803298 |
+| audio/nature.m4a | Cactus wren (field recording, cut and cleaned) | Cole Wolf | CC BY 4.0 | https://www.inaturalist.org/observations/176016816 |
+| audio/nature.m4a | Common raven (field recording, cut and cleaned) | Andrejus Gaidamavičius | CC BY 4.0 | https://www.inaturalist.org/observations/334325951 |
+| audio/nature.m4a | Common raven (field recording, cut and cleaned) | siznax | CC0 | https://www.inaturalist.org/observations/15337150 |
+| audio/nature.m4a | Red-tailed hawk (field recording, cut and cleaned) | ayden | CC BY 4.0 | https://www.inaturalist.org/observations/283049585 |
+| audio/nature.m4a | Red-tailed hawk (field recording, cut and cleaned) | gwtstl | CC BY 4.0 | https://www.inaturalist.org/observations/284540376 |
+| audio/nature.m4a | Common poorwill (field recording, cut and cleaned) | Millie Basden | CC BY 4.0 | https://www.inaturalist.org/observations/355927903 |
+| audio/nature.m4a | Common poorwill (field recording, cut and cleaned) | Craig Denson | CC BY 4.0 | https://www.inaturalist.org/observations/269066236 |
+| audio/nature.m4a | Citrus cicada (field recording, cut and cleaned) | Will Pearce | CC BY 4.0 | https://www.inaturalist.org/observations/335000294 |
+| audio/nature.m4a | Citrus cicada (field recording, cut and cleaned) | David Rankin | CC BY 4.0 | https://www.inaturalist.org/observations/322089454 |
+| audio/nature.m4a | White-tailed ptarmigan (field recording, cut and cleaned) | rdclark86 | CC0 | https://www.inaturalist.org/observations/188668878 |
+| audio/nature.m4a | Willow ptarmigan (field recording, cut and cleaned) | Jono | CC BY 4.0 | https://www.inaturalist.org/observations/221904938 |
+| audio/nature.m4a | Common raven (field recording, cut and cleaned) | siznax | CC0 | https://www.inaturalist.org/observations/15337150 |
+| audio/nature.m4a | Common raven (field recording, cut and cleaned) | Andrejus Gaidamavičius | CC BY 4.0 | https://www.inaturalist.org/observations/334325951 |
+| audio/nature.m4a | Black-legged kittiwake (field recording, cut and cleaned) | zappapy | CC0 | https://www.inaturalist.org/observations/374598114 |
+| audio/nature.m4a | Black-legged kittiwake (field recording, cut and cleaned) | Vladimír Fuka | CC BY 4.0 | https://www.inaturalist.org/observations/205958274 |
+| audio/nature.m4a | Great horned owl, slowed down for a snowy owl (field recording, cut and cleaned) | Ken Kneidel | CC0 | https://www.inaturalist.org/observations/67055570 |
+| audio/title.m4a | Cattails (one passage, made to loop) | Kevin MacLeod | CC BY 4.0 | https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100743 |
+| audio/calm.m4a | Windswept (one passage, made to loop) | Kevin MacLeod | CC BY 4.0 | https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100757 |
+| audio/danger.m4a | Stay the Course (one passage, made to loop) | Kevin MacLeod | CC BY 4.0 | https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900018 |
+| audio/chaos.m4a | Hot Pursuit (one passage, made to loop) | Kevin MacLeod | CC BY 4.0 | https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700084 |
+
+Music: "Cattails", "Windswept", "Stay the Course", "Hot Pursuit" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/
+
+The recordings above are packed by `tools/build-audio.py`. All other sounds (weapons, footsteps, engines, wind, rain, thunder, interface) are synthesized in code by `src/audio/`.
+
+## License texts
+
+### Rocketbox avatars (the hunter)
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

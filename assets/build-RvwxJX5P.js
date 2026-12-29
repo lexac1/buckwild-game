@@ -1,0 +1,1 @@
+import{t as e}from"./flora-B1LpCWY5.js";var t={flora:e,async scatter(){},async build(){return{update(){},reset(){},way:()=>null}}};export{t as default};
