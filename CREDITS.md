@@ -12,6 +12,7 @@
 | models/animal/bear.glb | Bear | Nyilonelycompany | CC Attribution | https://sketchfab.com/3d-models/ce0d5eb86cf5459bb6bd20244cb44b27 |
 | models/animal/wolf_howl.glb | Alpha wolf | PrinceAli | CC Attribution | https://sketchfab.com/3d-models/eabfb1220f3d4c4c88f3216bcf3d3bd0 |
 | models/wild/*.glb | Repainted, re-rigged and LODded by tools/bake-animals.ts from Walk Deer, Old Deer Male, Elk, Fully Rigged IK/FK Wolf and Bear (reposed and reshaped by tools/bear-shape.ts) | Eseyeyo, CDmir, Stacy Jnsn, stephenmmichie, Nyilonelycompany | CC Attribution, except Old Deer Male (CC0) | see the models/animal rows above |
+| models/wild/gator.glb | Crocodile Rig, reshaped into an alligator, repainted and re-rigged by tools/bake-animals.ts | ltorrance | CC Attribution | https://sketchfab.com/3d-models/5de6df03df494853964845db4089809f |
 | models/wild/cougar.glb | Lion animation low poly, reshaped, repainted and re-rigged by tools/bake-animals.ts | shabahaykel | CC Attribution | https://sketchfab.com/3d-models/47a9037f236740cabbed1388bf89463d |
 | models/wild/boar.glb | Pig, reshaped, repainted and re-rigged by tools/bake-animals.ts | 16nharris | CC Attribution | https://sketchfab.com/3d-models/83358848ab0b4b7c8cbbe9d6b0860468 |
 | models/wild/elk.glb | Deer, repainted and re-rigged by tools/bake-animals.ts | Graham.Tyler | CC Attribution | https://sketchfab.com/3d-models/f9ebf2fd3a1646c5a571038d141e77c3 |
@@ -105,6 +106,12 @@
 | tex/gray_rocks.* | gray_rocks | Poly Haven | CC0 | https://polyhaven.com/a/gray_rocks |
 | tex/lichen_rock.* | lichen_rock | Poly Haven | CC0 | https://polyhaven.com/a/lichen_rock |
 | tex/snow_03.* | snow_03 | Poly Haven | CC0 | https://polyhaven.com/a/snow_03 |
+| tex/mud_forest.* | mud_forest | Poly Haven | CC0 | https://polyhaven.com/a/mud_forest |
+| tex/forest_leaves_02.* | forest_leaves_02 | Poly Haven | CC0 | https://polyhaven.com/a/forest_leaves_02 |
+| tex/brown_mud_03.* | brown_mud_03 | Poly Haven | CC0 | https://polyhaven.com/a/brown_mud_03 |
+| tex/forrest_sand_01.* | forrest_sand_01 | Poly Haven | CC0 | https://polyhaven.com/a/forrest_sand_01 |
+| tex/marble_cliff_04.* | marble_cliff_04 | Poly Haven | CC0 | https://polyhaven.com/a/marble_cliff_04 |
+| tex/cypress_bark.* | metasequoia_bark (recolored gray) | Poly Haven | CC0 | https://polyhaven.com/a/metasequoia_bark |
 | fonts/national-park.woff2 | National Park (typeface) | Andrea Herstowski, Ben Hoepner, Jeremy Shellhorn | SIL OFL 1.1 | https://fonts.google.com/specimen/National+Park |
 | fonts/public-sans.woff2 | Public Sans (typeface) | USWDS, Dan Williams, Pablo Impallari, Rodrigo Fuenzalida | SIL OFL 1.1 | https://public-sans.digital.gov |
 | ui/* | Shop pictures and silhouettes | Rendered from the credited models above | Same licenses as the models | See each model row |
@@ -121,6 +128,14 @@
 | audio/nature.m4a | Barred owl (field recording, cut and cleaned) | Chase Harris | CC0 | https://www.inaturalist.org/observations/344110459 |
 | audio/nature.m4a | Barred owl (field recording, cut and cleaned) | murl10 | CC0 | https://www.inaturalist.org/observations/340694602 |
 | audio/nature.m4a | Great horned owl (field recording, cut and cleaned) | Ken Kneidel | CC0 | https://www.inaturalist.org/observations/67055570 |
+| audio/nature.m4a | Barred owl pair (field recording, cut and cleaned) | Chase Harris | CC0 | https://www.inaturalist.org/observations/343301382 |
+| audio/nature.m4a | American alligator bellowing (field recording, cut and cleaned) | aphaywood | CC BY 4.0 | https://www.inaturalist.org/observations/116698784 |
+| audio/nature.m4a | American bullfrog (field recording, cut and cleaned) | Ian | CC0 | https://www.inaturalist.org/observations/160202706 |
+| audio/nature.m4a | American bittern (field recording, cut and cleaned) | kellysater | CC0 | https://www.inaturalist.org/observations/273558936 |
+| audio/nature.m4a | Red-winged blackbird (field recording, cut and cleaned) | Steph Pereira | CC0 | https://www.inaturalist.org/observations/50614344 |
+| audio/nature.m4a | Red-winged blackbird (field recording, cut and cleaned) | Tyler Bishop | CC0 | https://www.inaturalist.org/observations/9744492 |
+| audio/nature.m4a | American green tree frogs (field recording, cut and cleaned) | Tim Ackerman | CC0 | https://www.inaturalist.org/observations/366904197 |
+| audio/nature.m4a | Walker's annual cicada (field recording, cut and cleaned) | Kirill Levchenko | CC0 | https://www.inaturalist.org/observations/232778641 |
 | audio/nature.m4a | Gray wolves, Oregon (field recording, cut and cleaned) | Konshau Duman | CC BY 4.0 | https://www.inaturalist.org/observations/400494698 |
 | audio/nature.m4a | Snowy tree cricket (field recording, cut and cleaned) | jeremyinglis | CC0 | https://www.inaturalist.org/observations/393335997 |
 | audio/nature.m4a | Stream (433589 stream-river-water-up-close, cut) | jackthemurray | CC0 | https://commons.wikimedia.org/wiki/File:433589_jackthemurray_stream-river-water-up-close.wav |
