@@ -61,6 +61,68 @@
 | models/nature/boulder.glb | boulder_01 | Poly Haven | CC0 | https://polyhaven.com/a/boulder_01 |
 | models/nature/rock_a.glb | rock_07 | Poly Haven | CC0 | https://polyhaven.com/a/rock_07 |
 | models/nature/rock_b.glb | rock_09 | Poly Haven | CC0 | https://polyhaven.com/a/rock_09 |
+| tex/town/paint.*.webp | green_rough_planks (color taken out, paint mask added) | Rob Tuytel, Poly Haven | CC0 | https://polyhaven.com/a/green_rough_planks |
+| tex/town/trim.*.webp | distressed_painted_planks (color taken out, paint mask added) | Rob Tuytel, Poly Haven | CC0 | https://polyhaven.com/a/distressed_painted_planks |
+| tex/town/metal.*.webp | green_metal_rust (color taken out, paint mask added) | Rob Tuytel, Poly Haven | CC0 | https://polyhaven.com/a/green_metal_rust |
+| tex/town/bare.*.webp | brown_planks_03 | Rob Tuytel, Poly Haven | CC0 | https://polyhaven.com/a/brown_planks_03 |
+| tex/town/raw.*.webp | raw_plank_wall | Dimitrios Savva, Poly Haven | CC0 | https://polyhaven.com/a/raw_plank_wall |
+| tex/town/shake.*.webp | roof_slates_02 | Rob Tuytel, Poly Haven | CC0 | https://polyhaven.com/a/roof_slates_02 |
+| tex/town/tin.*.webp | worn_corrugated_iron | Jenelle van Heerden and Dimitrios Savva, Poly Haven | CC0 | https://polyhaven.com/a/worn_corrugated_iron |
+| tex/town/rust.*.webp | rusty_metal_02 | Rob Tuytel, Poly Haven | CC0 | https://polyhaven.com/a/rusty_metal_02 |
+| tex/town/brick.*.webp | brick_wall_001 | Rob Tuytel and Dimitrios Savva, Poly Haven | CC0 | https://polyhaven.com/a/brick_wall_001 |
+| tex/town/stone.*.webp | stone_brick_wall_001 | Dimitrios Savva and Rico Cilliers, Poly Haven | CC0 | https://polyhaven.com/a/stone_brick_wall_001 |
+| tex/town/concrete.*.webp | dirty_concrete | Rob Tuytel, Poly Haven | CC0 | https://polyhaven.com/a/dirty_concrete |
+| models/town/props.glb | wine_barrel_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wine_barrel_01 |
+| models/town/props.glb | wooden_crate_02 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_crate_02 |
+| models/town/props.glb | propane_tank (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/propane_tank |
+| models/town/props.glb | old_tyre (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/old_tyre |
+| models/town/props.glb | metal_trash_can (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/metal_trash_can |
+| models/town/props.glb | wooden_axe (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_axe |
+| models/town/props.glb | wooden_picnic_table (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_picnic_table |
+| models/town/props.glb | planter_box_02 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/planter_box_02 |
+| models/town/props.glb | planter_pot_clay (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/planter_pot_clay |
+| models/town/props.glb | painted_wooden_bench (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/painted_wooden_bench |
+| models/town/props.glb | Rockingchair_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/Rockingchair_01 |
+| models/town/props.glb | rusted_wheel_rim_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/rusted_wheel_rim_01 |
+| models/town/props.glb | garden_gnome (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/garden_gnome |
+| models/town/props.glb | power_box_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/power_box_01 |
+| models/town/props.glb | industrial_wall_lamp (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/industrial_wall_lamp |
+| models/town/props.glb | plastic_crate_02 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/plastic_crate_02 |
+| models/town/props.glb | metal_jerrycan_green (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/metal_jerrycan_green |
+| models/town/props.glb | trashbag (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/trashbag |
+| models/town/props.glb | wooden_bucket_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_bucket_01 |
+| models/town/props.glb | rusted_spade_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/rusted_spade_01 |
+| models/town/props.glb | cardboard_box_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/cardboard_box_01 |
+| models/town/props.glb | exterior_aircon_unit (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/exterior_aircon_unit |
+| models/town/props.glb | garden_hose_wall_mounted_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/garden_hose_wall_mounted_01 |
+| models/town/props.glb | wooden_ladder (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_ladder |
+| models/town/props.glb | portable_generator (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/portable_generator |
+| models/town/props.glb | metal_tool_chest (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/metal_tool_chest |
+| models/town/props.glb | drill_press_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/drill_press_01 |
+| models/town/props.glb | cement_bag (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/cement_bag |
+| models/town/props.glb | plastic_monobloc_chair_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/plastic_monobloc_chair_01 |
+| models/town/props.glb | watering_can_metal_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/watering_can_metal_01 |
+| models/town/props.glb | worn_metal_rack (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/worn_metal_rack |
+| models/town/props.glb | barrel_stove (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/barrel_stove |
+| models/town/props.glb | covered_car (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/covered_car |
+| models/town/props.glb | ammo_box (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/ammo_box |
+| models/town/props.glb | nettle_plant (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/nettle_plant |
+| models/town/props.glb | weed_plant_02 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/weed_plant_02 |
+| tex/town/goods.webp | ammo_box (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/ammo_box |
+| tex/town/goods.webp | cardboard_box_01 (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/cardboard_box_01 |
+| tex/town/goods.webp | metal_jerrycan_green (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/metal_jerrycan_green |
+| tex/town/goods.webp | wooden_crate_02 (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_crate_02 |
+| tex/town/goods.webp | metal_office_desk (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/metal_office_desk |
+| tex/town/goods.webp | desk_lamp_arm_01 (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/desk_lamp_arm_01 |
+| tex/town/goods.webp | book_encyclopedia_set_01 (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/book_encyclopedia_set_01 |
+| tex/town/goods.webp | Television_01 (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/Television_01 |
+| tex/town/goods.webp | wooden_bucket_01 (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_bucket_01 |
+| tex/town/goods.webp | medical_box (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/medical_box |
+| tex/town/goods.webp | planter_pot_clay (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/planter_pot_clay |
+| tex/town/goods.webp | Rockingchair_01 (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/Rockingchair_01 |
+| tex/town/goods.webp | vintage_oil_lamp (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/vintage_oil_lamp |
+| tex/town/goods.webp | bull_head (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/bull_head |
+| tex/town/goods.webp | CashRegister_01 (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/CashRegister_01 |
 | models/nature/cliff_a.glb | rock_face_01 | Poly Haven | CC0 | https://polyhaven.com/a/rock_face_01 |
 | models/nature/cliff_b.glb | rock_face_02 | Poly Haven | CC0 | https://polyhaven.com/a/rock_face_02 |
 | models/nature/branches.glb | dry_branches_medium_01 | Poly Haven | CC0 | https://polyhaven.com/a/dry_branches_medium_01 |
