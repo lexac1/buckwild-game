@@ -171,6 +171,28 @@
 | models/town/swamp.glb | wooden_bucket_02 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_bucket_02 |
 | models/town/swamp.glb | tire_pump (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/tire_pump |
 | models/town/swamp.glb | fern_02 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/fern_02 |
+| models/town/north.glb | plastic_crate_03 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/plastic_crate_03 |
+| models/town/north.glb | ocean_buoy (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/ocean_buoy |
+| models/town/north.glb | life_jacket (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/life_jacket |
+| models/town/north.glb | lifebuoy (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/lifebuoy |
+| models/town/north.glb | plastic_jerrycan (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/plastic_jerrycan |
+| models/town/north.glb | wicker_basket_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wicker_basket_01 |
+| models/town/north.glb | wooden_bucket_02 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_bucket_02 |
+| models/town/north.glb | Lantern_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/Lantern_01 |
+| models/town/north.glb | pot_enamel_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/pot_enamel_01 |
+| models/town/north.glb | wooden_stool_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_stool_01 |
+| models/town/north.glb | utility_box_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/utility_box_01 |
+| models/town/north.glb | old_military_crate (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/old_military_crate |
+| models/town/north.glb | wooden_barrels_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_barrels_01 |
+| models/town/north.glb | plastic_container (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/plastic_container |
+| models/town/north.glb | small_lpg_tank (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/small_lpg_tank |
+| models/town/north.glb | security_light (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/security_light |
+| models/town/north.glb | barrel_03 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/barrel_03 |
+| models/town/north.glb | metal_jerrycan (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/metal_jerrycan |
+| models/town/north.glb | standing_chalkboard_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/standing_chalkboard_01 |
+| models/town/north.glb | wooden_broom (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_broom |
+| models/town/north.glb | hand_truck (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/hand_truck |
+| models/town/north.glb | metal_toolbox (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/metal_toolbox |
 | tex/town/goods.webp | ammo_box (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/ammo_box |
 | tex/town/goods.webp | cardboard_box_01 (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/cardboard_box_01 |
 | tex/town/goods.webp | metal_jerrycan_green (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/metal_jerrycan_green |
