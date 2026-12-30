@@ -1,0 +1,1 @@
+export{i as icicles}from"./build-B924mOci.js";
