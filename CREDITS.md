@@ -44,7 +44,7 @@
 | models/weapon/grenade.glb | Hand Grenade M67 | Sean Thomas | CC Attribution | https://sketchfab.com/3d-models/e10ddaba28ba44b2ac060706f7e85595 |
 | models/weapon/binoculars.glb | Zeiss6x30 Binoculars - GameAsset | David Falke | CC Attribution | https://sketchfab.com/3d-models/6592de15286149de97b171c1fc74e3c6 |
 | models/vehicle/atv.glb | Five Props Assignment (the quad only: straightened, resized, repainted, with new wheels) | MyrddinMonstrey | CC BY 4.0 | https://sketchfab.com/3d-models/five-props-assignment-3af057932ede453a999c1573a26095ae |
-| models/vehicle/pickup.glb | Toyota Pickup truck (name and plates painted out) | alban | CC Attribution | https://sketchfab.com/3d-models/cad83751a295463bbb8b823c11a181ea |
+| models/vehicle/pickup.glb | camioneta (stand removed, tailgate closed, resized, packed) | 94Zazen | CC Attribution | https://sketchfab.com/3d-models/9024c86d9f474db6b379ca02932d1d5d |
 | models/vehicle/jeep.glb | Jeep Rubicon | Armawiz | CC Attribution | https://sketchfab.com/3d-models/178f22467bae4c729bdcc15dbc7e445d |
 | models/prop/lodge.glb | Log Cabin | Danciu Cristian-Alexa | CC Attribution | https://sketchfab.com/3d-models/526b1eb74e054baf9e25f00a8cd1bc81 |
 | models/prop/cabin.glb | Cheap Log Cabin | bilgehan.korkmaz | CC Attribution | https://sketchfab.com/3d-models/2980981e686d45bebfd871d273457da1 |
@@ -108,6 +108,49 @@
 | models/town/props.glb | ammo_box (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/ammo_box |
 | models/town/props.glb | nettle_plant (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/nettle_plant |
 | models/town/props.glb | weed_plant_02 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/weed_plant_02 |
+| models/town/canyon.glb | bar_chair_round_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/bar_chair_round_01 |
+| models/town/canyon.glb | concrete_road_barrier (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/concrete_road_barrier |
+| models/town/canyon.glb | fire_hydrant (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/fire_hydrant |
+| models/town/canyon.glb | television_02 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/television_02 |
+| models/town/canyon.glb | old_bed_frame (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/old_bed_frame |
+| models/town/canyon.glb | WetFloorSign_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/WetFloorSign_01 |
+| models/town/canyon.glb | metal_toolbox (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/metal_toolbox |
+| models/town/canyon.glb | small_oil_can_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/small_oil_can_01 |
+| models/town/canyon.glb | oil_tin (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/oil_tin |
+| models/town/canyon.glb | hand_truck (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/hand_truck |
+| models/town/canyon.glb | wooden_broom (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_broom |
+| models/town/canyon.glb | lifebuoy (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/lifebuoy |
+| models/town/canyon.glb | electric_stove (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/electric_stove |
+| models/town/canyon.glb | boombox (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/boombox |
+| models/town/canyon.glb | vintage_suitcase (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/vintage_suitcase |
+| models/town/canyon.glb | portable_searchlight (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/portable_searchlight |
+| models/town/canyon.glb | old_military_crate (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/old_military_crate |
+| models/town/canyon.glb | utility_box_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/utility_box_01 |
+| models/town/canyon.glb | wooden_barrels_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_barrels_01 |
+| models/town/canyon.glb | flood_lights (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/flood_lights |
+| models/town/canyon.glb | vintage_video_camera (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/vintage_video_camera |
+| models/town/canyon.glb | folding_wooden_stool (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/folding_wooden_stool |
+| models/town/canyon.glb | Megaphone_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/Megaphone_01 |
+| models/town/canyon.glb | wooden_lantern_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_lantern_01 |
+| models/town/canyon.glb | horse_statue_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/horse_statue_01 |
+| models/town/canyon.glb | treasure_chest (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/treasure_chest |
+| models/town/canyon.glb | vintage_grandfather_clock_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/vintage_grandfather_clock_01 |
+| models/town/canyon.glb | ladder_sectioned_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/ladder_sectioned_01 |
+| models/town/canyon.glb | tool_cart (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/tool_cart |
+| models/town/canyon.glb | painted_wooden_chair_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/painted_wooden_chair_01 |
+| models/town/canyon.glb | painted_wooden_table (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/painted_wooden_table |
+| models/town/canyon.glb | old_military_compressor (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/old_military_compressor |
+| models/town/canyon.glb | korean_public_payphone_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/korean_public_payphone_01 |
+| models/town/canyon.glb | small_lpg_tank (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/small_lpg_tank |
+| models/town/canyon.glb | plastic_container (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/plastic_container |
+| models/town/canyon.glb | wooden_stool_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_stool_01 |
+| models/town/canyon.glb | outdoor_table_chair_set_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/outdoor_table_chair_set_01 |
+| models/town/canyon.glb | CoffeeCart_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/CoffeeCart_01 |
+| models/town/canyon.glb | sledgehammer_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/sledgehammer_01 |
+| models/town/canyon.glb | picke_dirty_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/picke_dirty_01 |
+| models/town/canyon.glb | CashRegister_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/CashRegister_01 |
+| models/town/canyon.glb | bull_head (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/bull_head |
+| models/town/canyon.glb | dry_branches_medium_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/dry_branches_medium_01 |
 | tex/town/goods.webp | ammo_box (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/ammo_box |
 | tex/town/goods.webp | cardboard_box_01 (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/cardboard_box_01 |
 | tex/town/goods.webp | metal_jerrycan_green (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/metal_jerrycan_green |
