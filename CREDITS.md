@@ -151,6 +151,26 @@
 | models/town/canyon.glb | CashRegister_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/CashRegister_01 |
 | models/town/canyon.glb | bull_head (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/bull_head |
 | models/town/canyon.glb | dry_branches_medium_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/dry_branches_medium_01 |
+| models/town/swamp.glb | lifebuoy (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/lifebuoy |
+| models/town/swamp.glb | life_jacket (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/life_jacket |
+| models/town/swamp.glb | ocean_buoy (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/ocean_buoy |
+| models/town/swamp.glb | plastic_jerrycan (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/plastic_jerrycan |
+| models/town/swamp.glb | metal_jerrycan (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/metal_jerrycan |
+| models/town/swamp.glb | Barrel_02 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/Barrel_02 |
+| models/town/swamp.glb | barrel_03 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/barrel_03 |
+| models/town/swamp.glb | pot_enamel_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/pot_enamel_01 |
+| models/town/swamp.glb | wicker_basket_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wicker_basket_01 |
+| models/town/swamp.glb | wooden_broom (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_broom |
+| models/town/swamp.glb | fishermans_hat (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/fishermans_hat |
+| models/town/swamp.glb | metal_toolbox (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/metal_toolbox |
+| models/town/swamp.glb | ceiling_fan (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/ceiling_fan |
+| models/town/swamp.glb | Lantern_01 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/Lantern_01 |
+| models/town/swamp.glb | folding_wooden_stool (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/folding_wooden_stool |
+| models/town/swamp.glb | plastic_crate_03 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/plastic_crate_03 |
+| models/town/swamp.glb | can_rusted (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/can_rusted |
+| models/town/swamp.glb | wooden_bucket_02 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/wooden_bucket_02 |
+| models/town/swamp.glb | tire_pump (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/tire_pump |
+| models/town/swamp.glb | fern_02 (simplified, packed) | Poly Haven | CC0 | https://polyhaven.com/a/fern_02 |
 | tex/town/goods.webp | ammo_box (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/ammo_box |
 | tex/town/goods.webp | cardboard_box_01 (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/cardboard_box_01 |
 | tex/town/goods.webp | metal_jerrycan_green (a picture of it) | Poly Haven | CC0 | https://polyhaven.com/a/metal_jerrycan_green |
