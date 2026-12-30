@@ -111,6 +111,8 @@
 | tex/brown_mud_03.* | brown_mud_03 | Poly Haven | CC0 | https://polyhaven.com/a/brown_mud_03 |
 | tex/forrest_sand_01.* | forrest_sand_01 | Poly Haven | CC0 | https://polyhaven.com/a/forrest_sand_01 |
 | tex/marble_cliff_04.* | marble_cliff_04 | Poly Haven | CC0 | https://polyhaven.com/a/marble_cliff_04 |
+| tex/marble_cliff_03.* | marble_cliff_03 | Poly Haven | CC0 | https://polyhaven.com/a/marble_cliff_03 |
+| tex/dark_rock_02.* | dark_rock_02 | Poly Haven | CC0 | https://polyhaven.com/a/dark_rock_02 |
 | tex/cypress_bark.* | metasequoia_bark (recolored gray) | Poly Haven | CC0 | https://polyhaven.com/a/metasequoia_bark |
 | fonts/national-park.woff2 | National Park (typeface) | Andrea Herstowski, Ben Hoepner, Jeremy Shellhorn | SIL OFL 1.1 | https://fonts.google.com/specimen/National+Park |
 | fonts/public-sans.woff2 | Public Sans (typeface) | USWDS, Dan Williams, Pablo Impallari, Rodrigo Fuenzalida | SIL OFL 1.1 | https://public-sans.digital.gov |
