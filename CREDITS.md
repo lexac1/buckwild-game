@@ -274,6 +274,18 @@
 | ui/gear-bait.webp | Galvanised Steel Bucket (picture of it, with our own handle and corn) | DJMiddi | CC Attribution | https://sketchfab.com/3d-models/d9e6ece6e7e84597bef214ce3b289acd |
 | ui/gear-bait.webp | Food Apple 01 (picture of a bucketful) | Oliver Harries, Poly Haven | CC0 | https://polyhaven.com/a/food_apple_01 |
 | ui/gear-thermos.webp | Modified Thermos (picture of it) | Alex Weber, Poly Haven | CC0 | https://polyhaven.com/a/modified_thermos |
+| ui/gear-ammo.webp | ammo_box (picture of it) | DanKit, Poly Haven | CC0 | https://polyhaven.com/a/ammo_box |
+| ui/gear-fuel.webp | metal_jerrycan_green (picture of it) | Ulan Cabanilla, Poly Haven | CC0 | https://polyhaven.com/a/metal_jerrycan_green |
+| ui/gear-cot.webp | old_bed_frame (picture of it) | Luca B, Poly Haven | CC0 | https://polyhaven.com/a/old_bed_frame |
+| ui/gear-parcel.webp | cardboard_box_01 (picture of it) | Rahul Chaudhary, Poly Haven | CC0 | https://polyhaven.com/a/cardboard_box_01 |
+| ui/shop-*.webp | CashRegister_01 (picture of it) | Joe Seabuhr, Poly Haven | CC0 | https://polyhaven.com/a/CashRegister_01 |
+| ui/shop-*.webp | vintage_oil_lamp (picture of it) | Monsta3D, Poly Haven | CC0 | https://polyhaven.com/a/vintage_oil_lamp |
+| ui/shop-*.webp | vintage_suitcase (picture of it) | Maximilian Schuster, Poly Haven | CC0 | https://polyhaven.com/a/vintage_suitcase |
+| ui/shop-*.webp | wicker_basket_01 (picture of it) | Kuutti Siitonen, Poly Haven | CC0 | https://polyhaven.com/a/wicker_basket_01 |
+| ui/shop-*.webp | cardboard_box_01 (picture of it) | Rahul Chaudhary, Poly Haven | CC0 | https://polyhaven.com/a/cardboard_box_01 |
+| ui/shop-*.webp | green_rough_planks (picture of a wall of it) | Rob Tuytel, Poly Haven | CC0 | https://polyhaven.com/a/green_rough_planks |
+| ui/shop-*.webp | brown_planks_03 (picture of shelves of it) | Rob Tuytel, Poly Haven | CC0 | https://polyhaven.com/a/brown_planks_03 |
+| ui/shop-*.webp | raw_plank_wall (picture of a counter of it) | Dimitrios Savva, Poly Haven | CC0 | https://polyhaven.com/a/raw_plank_wall |
 | ui/* | Shop pictures and silhouettes | Rendered from the credited models above | Same licenses as the models | See each model row |
 | audio/nature.m4a | American crow (field recording, cut and cleaned) | Skyler Principe | CC BY 4.0 | https://www.inaturalist.org/observations/195834674 |
 | audio/nature.m4a | Blue jay (field recording, cut and cleaned) | Mila Barreto | CC BY 4.0 | https://www.inaturalist.org/observations/187331863 |
