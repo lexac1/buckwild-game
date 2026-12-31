@@ -45,6 +45,7 @@
 | models/weapon/binoculars.glb | Zeiss6x30 Binoculars - GameAsset | David Falke | CC Attribution | https://sketchfab.com/3d-models/6592de15286149de97b171c1fc74e3c6 |
 | models/vehicle/atv.glb | Five Props Assignment (the quad only: straightened, resized, repainted, with new wheels) | MyrddinMonstrey | CC BY 4.0 | https://sketchfab.com/3d-models/five-props-assignment-3af057932ede453a999c1573a26095ae |
 | models/vehicle/pickup.glb | camioneta (stand removed, tailgate closed, resized, packed) | 94Zazen | CC Attribution | https://sketchfab.com/3d-models/9024c86d9f474db6b379ca02932d1d5d |
+| truck/*.webp | camioneta (its paint and where it has worn off, worked out from its picture by tools/truck-paint.ts) | 94Zazen | CC Attribution | https://sketchfab.com/3d-models/9024c86d9f474db6b379ca02932d1d5d |
 | models/vehicle/jeep.glb | Jeep Rubicon | Armawiz | CC Attribution | https://sketchfab.com/3d-models/178f22467bae4c729bdcc15dbc7e445d |
 | models/prop/lodge.glb | Log Cabin | Danciu Cristian-Alexa | CC Attribution | https://sketchfab.com/3d-models/526b1eb74e054baf9e25f00a8cd1bc81 |
 | models/prop/cabin.glb | Cheap Log Cabin | bilgehan.korkmaz | CC Attribution | https://sketchfab.com/3d-models/2980981e686d45bebfd871d273457da1 |
