@@ -262,7 +262,17 @@
 | tex/dark_rock_02.* | dark_rock_02 | Poly Haven | CC0 | https://polyhaven.com/a/dark_rock_02 |
 | tex/cypress_bark.* | metasequoia_bark (recolored gray) | Poly Haven | CC0 | https://polyhaven.com/a/metasequoia_bark |
 | fonts/national-park.woff2 | National Park (typeface) | Andrea Herstowski, Ben Hoepner, Jeremy Shellhorn | SIL OFL 1.1 | https://fonts.google.com/specimen/National+Park |
+| fonts/rokkitt.woff2 | Rokkitt (typeface) | Vernon Adams and the Rokkitt Project Authors | SIL OFL 1.1 | https://fonts.google.com/specimen/Rokkitt |
 | fonts/public-sans.woff2 | Public Sans (typeface) | USWDS, Dan Williams, Pablo Impallari, Rodrigo Fuenzalida | SIL OFL 1.1 | https://public-sans.digital.gov |
+| models/gear/football.glb | Football helmet from Poly by Google (thinned out, repainted, its stripe left out) | Poly by Google, kept on Sketchfab by IronEqual | CC Attribution | https://sketchfab.com/3d-models/ed48393824414dbfa100ff0072fa52d8 |
+| tex/gear_leather.* | brown_leather (color taken out) | Rob Tuytel, Poly Haven | CC0 | https://polyhaven.com/a/brown_leather |
+| ui/gear-backpack.webp | Old Soviet Backpack (picture of it) | TwilightFox | CC Attribution | https://sketchfab.com/3d-models/bb89dfa7ec13478e85645497dfeafdcd |
+| ui/gear-quietboots.webp | Felt boots (Valenki) lowpoly ATOM RPG (picture of one pair) | KIFIR | CC Attribution | https://sketchfab.com/3d-models/08f0cce561aa44079cb8fa352a9daa76 |
+| ui/gear-scope.webp | Sniper Scope (picture of it, darkened) | CALD | CC Attribution | https://sketchfab.com/3d-models/81984b972b9743cda6f7ff128cea63ce |
+| ui/gear-knives.webp | Knife collection (picture of six, in a leather roll of our own) | Helindu | CC Attribution | https://sketchfab.com/3d-models/7f6df3818e5544c982e8cbbbbcb6305c |
+| ui/gear-bait.webp | Galvanised Steel Bucket (picture of it, with our own handle and corn) | DJMiddi | CC Attribution | https://sketchfab.com/3d-models/d9e6ece6e7e84597bef214ce3b289acd |
+| ui/gear-bait.webp | Food Apple 01 (picture of a bucketful) | Oliver Harries, Poly Haven | CC0 | https://polyhaven.com/a/food_apple_01 |
+| ui/gear-thermos.webp | Modified Thermos (picture of it) | Alex Weber, Poly Haven | CC0 | https://polyhaven.com/a/modified_thermos |
 | ui/* | Shop pictures and silhouettes | Rendered from the credited models above | Same licenses as the models | See each model row |
 | audio/nature.m4a | American crow (field recording, cut and cleaned) | Skyler Principe | CC BY 4.0 | https://www.inaturalist.org/observations/195834674 |
 | audio/nature.m4a | Blue jay (field recording, cut and cleaned) | Mila Barreto | CC BY 4.0 | https://www.inaturalist.org/observations/187331863 |
